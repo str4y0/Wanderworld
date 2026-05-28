@@ -1,16 +1,38 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="et">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="style.css">
-    <title>WanderWorld</title>
+  <meta charset="UTF-8" />
+  <title>WanderWorld</title>
+  <link rel="stylesheet" href="style.css" />
 </head>
-
 <body>
  
-    
-
-
+  <h1>WanderWorld</h1>
+ 
+  <!-- Liitumise vorm -->
+  <div id="join-form">
+    <input id="username-input" type="text" placeholder="Sinu nimi..." maxlength="20" />
+    <button id="join-btn">Liitu</button>
+  </div>
+ 
+  <!-- Rääkimise rida  -->
+  <div id="talk-row">
+    <input id="talk-input" type="text" placeholder="Ütle midagi..." maxlength="200" />
+    <button id="talk-btn">Räägi</button>
+    <button id="leave-btn">Lahku</button>
+  </div>
+ 
+  <!-- Info tekst -->
+  <p id="status">Laadimine...</p>
+  <p id="error"></p>
+ 
+  <!-- Mängu kaart -->
+  <div id="world-wrap">
+    <div id="world"></div>
+  </div>
+ 
+  <p id="player-count"></p>
+ 
+  <script src="script.js"></script>
 </body>
 </html>

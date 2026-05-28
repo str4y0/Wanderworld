@@ -1,0 +1,120 @@
+body {
+  background: #111;
+  color: white;
+  font-family: monospace;
+  padding: 20px;
+}
+
+h1 {
+  color: #7ef578;
+  margin-bottom: 16px;
+}
+
+input {
+  padding: 6px 10px;
+  font-size: 14px;
+  border-radius: 5px;
+  border: 1px solid #555;
+  background: #222;
+  color: white;
+}
+
+button {
+  padding: 6px 14px;
+  font-size: 14px;
+  border-radius: 5px;
+  border: 1px solid #555;
+  background: #222;
+  color: white;
+  cursor: pointer;
+  margin-left: 6px;
+}
+
+button:hover {
+  background: #333;
+}
+
+#talk-row {
+  display: none;
+  margin-top: 10px;
+}
+
+#status {
+  color: #888;
+  margin-top: 10px;
+  font-size: 13px;
+}
+
+#error {
+  color: red;
+  font-size: 13px;
+}
+
+/* Kaardi ümbris */
+#world-wrap {
+  margin-top: 12px;
+  width: 100%;
+  max-width: 820px;
+  overflow: hidden;
+  border: 1px solid #2a4a2a;
+  border-radius: 8px;
+  background: #1e3a1e;
+  cursor: crosshair;
+}
+
+#world {
+  position: relative;
+  width: 800px;
+  height: 600px;
+  transform-origin: top left;
+}
+
+/* Iga mängija konteiner */
+.mangija {
+  position: absolute;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  transform: translate(-50%, -50%);
+  pointer-events: none;
+}
+
+/* Mängija pilt */
+.mangija img {
+  width: 32px;
+  height: 32px;
+  image-rendering: pixelated;
+}
+
+/* Mängija nimi */
+.mangija .nimi {
+  font-size: 10px;
+  background: rgba(0, 0, 0, 0.6);
+  padding: 1px 5px;
+  border-radius: 3px;
+  margin-top: 2px;
+  white-space: nowrap;
+}
+
+.mangija .minu-nimi {
+  color: #7ef578;
+}
+
+/* Kõnemull */
+.mangija .mull {
+  font-size: 10px;
+  background: white;
+  color: black;
+  padding: 3px 8px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  margin-bottom: 4px;
+  max-width: 140px;
+  text-align: center;
+}
+
+#player-count {
+  font-size: 12px;
+  color: #666;
+  margin-top: 8px;
+}
